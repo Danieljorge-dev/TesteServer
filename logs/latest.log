@@ -1,0 +1,451 @@
+[13:23:14] [main/INFO]: Loading Minecraft 1.21.8 with Fabric Loader 0.17.2
+[13:23:14] [main/WARN]: Warnings were found!
+ - Mod 'Dynamic Lights' (dynamiclights) 1.8.9+mod recommends any version of midnightlib, which is missing!
+	 - You should install any version of midnightlib for the optimal experience.
+[13:23:14] [main/INFO]: Loading 127 mods:
+	- cloth-config 19.0.147
+	   \-- cloth-basic-math 0.6.1
+	- dynamiclights 1.8.9+mod
+	- e4mc_minecraft 5.4.1
+	   \-- folk_sisby_kaleido-config 0.3.1+1.3.1
+	- fabric-api 0.133.4+1.21.8
+	   |-- fabric-api-base 0.5.0+cd8c0daa2c
+	   |-- fabric-api-lookup-api-v1 1.6.101+946bf4c32c
+	   |-- fabric-biome-api-v1 16.0.11+946bf4c32c
+	   |-- fabric-block-api-v1 1.1.3+946bf4c32c
+	   |-- fabric-block-view-api-v2 1.0.31+946bf4c32c
+	   |-- fabric-command-api-v2 2.3.1+52fff9ec2c
+	   |-- fabric-content-registries-v0 10.1.0+c75de69d2c
+	   |-- fabric-convention-tags-v1 2.1.41+7f945d5b2c
+	   |-- fabric-convention-tags-v2 2.15.6+eb5df52f2c
+	   |-- fabric-crash-report-info-v1 0.3.15+946bf4c32c
+	   |-- fabric-data-attachment-api-v1 1.8.13+38b5f74e2c
+	   |-- fabric-data-generation-api-v1 23.2.7+0b1ef9762c
+	   |-- fabric-dimensions-v1 4.0.20+948fc79a2c
+	   |-- fabric-entity-events-v1 2.1.2+c9e472732c
+	   |-- fabric-events-interaction-v0 4.0.25+946bf4c32c
+	   |-- fabric-game-rule-api-v1 1.0.73+c64c9c5b2c
+	   |-- fabric-item-api-v1 11.5.0+02ce13f42c
+	   |-- fabric-item-group-api-v1 4.2.14+c5f9bbc12c
+	   |-- fabric-key-binding-api-v1 1.0.65+946bf4c32c
+	   |-- fabric-lifecycle-events-v1 2.6.4+db4dfd852c
+	   |-- fabric-loot-api-v2 3.0.56+3f89f5a52c
+	   |-- fabric-loot-api-v3 2.0.3+946bf4c32c
+	   |-- fabric-message-api-v1 6.1.2+946bf4c32c
+	   |-- fabric-model-loading-api-v1 5.2.7+946bf4c32c
+	   |-- fabric-networking-api-v1 5.0.3+4ddbf91b2c
+	   |-- fabric-object-builder-api-v1 21.1.9+946bf4c32c
+	   |-- fabric-particles-v1 4.1.9+946bf4c32c
+	   |-- fabric-recipe-api-v1 8.1.16+946bf4c32c
+	   |-- fabric-registry-sync-v0 6.1.29+946bf4c32c
+	   |-- fabric-renderer-api-v1 7.0.4+208eed172c
+	   |-- fabric-renderer-indigo 4.0.4+946bf4c32c
+	   |-- fabric-rendering-fluids-v1 3.1.31+fa6cb72b2c
+	   |-- fabric-rendering-v1 12.5.1+fbe231d52c
+	   |-- fabric-resource-conditions-api-v1 5.0.25+98e6d6db2c
+	   |-- fabric-resource-loader-v0 3.1.12+020423442c
+	   |-- fabric-screen-api-v1 2.1.1+277ecf7d2c
+	   |-- fabric-screen-handler-api-v1 1.3.138+946bf4c32c
+	   |-- fabric-serialization-api-v1 1.0.0+fc0e5aba2c
+	   |-- fabric-sound-api-v1 1.0.42+946bf4c32c
+	   |-- fabric-tag-api-v1 1.2.2+946bf4c32c
+	   |-- fabric-transfer-api-v1 6.0.6+946bf4c32c
+	   \-- fabric-transitive-access-wideners-v1 6.5.0+c847ce762c
+	- fabric-language-kotlin 1.13.6+kotlin.2.2.20
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.2.20
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.2.20
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.2.20
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.2.20
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.29.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.10.2
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.10.2
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.7.1
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.8.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.8.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.9.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.9.0
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.9.0
+	- fabricloader 0.17.2
+	   \-- mixinextras 0.5.0
+	- fallingtree 1.21.8.3
+	- floodgate 2.2.5-SNAPSHOT
+	   |-- aopalliance_aopalliance 1.0
+	   |-- com_google_guava_failureaccess 1.0.1
+	   |-- jakarta_inject_jakarta_inject-api 2.0.1
+	   |-- javax_inject_javax_inject 1
+	   |-- org_geysermc_cumulus_cumulus 1.1.2
+	   |-- org_geysermc_event_events 1.1-SNAPSHOT
+	   |-- org_geysermc_geyser_common_unshaded 2.2.1-SNAPSHOT
+	   |-- org_java-websocket_java-websocket 1.5.2
+	   \-- org_lanternpowered_lmbda 2.0.0
+	- geyser-fabric 2.8.3-SNAPSHOT
+	   |-- cloud 2.0.0-beta.12
+	   |    |-- io_leangen_geantyref_geantyref 1.3.15
+	   |    |-- org_incendo_cloud-brigadier 2.0.0-beta.11
+	   |    |-- org_incendo_cloud-core 2.0.0
+	   |    |-- org_incendo_cloud-minecraft-modded-common-fabric-repack 2.0.0-beta.12
+	   |    \-- org_incendo_cloud-services 2.0.0
+	   |-- com_fasterxml_jackson_core_jackson-annotations 2.18.0
+	   |-- com_fasterxml_jackson_core_jackson-core 2.18.0
+	   |-- com_fasterxml_jackson_core_jackson-databind 2.18.0
+	   |-- com_fasterxml_jackson_dataformat_jackson-dataformat-yaml 2.18.0
+	   |-- com_google_errorprone_error_prone_annotations 2.27.0
+	   |-- com_nukkitx_natives 1.0.3
+	   |-- fabric-permissions-api-v0 0.4.1
+	   |-- io_airlift_aircompressor 0.27
+	   |-- io_jsonwebtoken_jjwt-api 0.12.6
+	   |-- io_jsonwebtoken_jjwt-gson 0.12.6
+	   |-- io_jsonwebtoken_jjwt-impl 0.12.6
+	   |-- io_netty_netty-codec-haproxy 4.2.3
+	   |-- net_jodah_expiringmap 0.5.10
+	   |-- net_kyori_adventure-api 4.24.0
+	   |-- net_kyori_adventure-key 4.24.0
+	   |-- net_kyori_adventure-nbt 4.24.0
+	   |-- net_kyori_adventure-text-serializer-commons 4.24.0
+	   |-- net_kyori_adventure-text-serializer-gson 4.24.0
+	   |-- net_kyori_adventure-text-serializer-json 4.24.0
+	   |-- net_kyori_adventure-text-serializer-json-legacy-impl 4.24.0
+	   |-- net_kyori_adventure-text-serializer-legacy 4.24.0
+	   |-- net_kyori_adventure-text-serializer-plain 4.24.0
+	   |-- net_kyori_examination-api 1.3.0
+	   |-- net_kyori_examination-string 1.3.0
+	   |-- net_kyori_option 1.1.0
+	   |-- net_lenni0451_commons_httpclient 1.6.0
+	   |-- net_raphimc_minecraftauth 4.1.1
+	   |-- org_bitbucket_b_c_jose4j 0.9.6
+	   |-- org_cloudburstmc_math_api 2.0
+	   |-- org_cloudburstmc_math_immutable 2.0
+	   |-- org_cloudburstmc_nbt 3.0.3
+	   |-- org_geysermc_api_base-api 1.0.2
+	   |-- org_geysermc_cumulus_cumulus 1.1.2
+	   |-- org_geysermc_event_events 1.1-SNAPSHOT
+	   |-- org_lanternpowered_lmbda 2.0.0
+	   \-- org_yaml_snakeyaml 2.2
+	- java 21
+	- minecraft 1.21.8
+	- silk-all 1.11.3
+	   |-- silk-commands 1.11.3
+	   |-- silk-core 1.11.3
+	   |-- silk-game 1.11.3
+	   |-- silk-igui 1.11.3
+	   |-- silk-nbt 1.11.3
+	   |-- silk-network 1.11.3
+	   \-- silk-persistence 1.11.3
+	- skinrestorer 2.4.3+1.21.6-fabric
+	   \-- org_mineskin_java-client 3.0.6-SNAPSHOT
+	- veinminer 2.5.0
+	   \-- de_miraculixx_core_dev 2.5.0
+	- viafabric 0.4.19+118-main
+	   |-- cotton-client-commands 1.1.0+1.15.2
+	   \-- viafabric-mc1218 0.4.19+118-main
+	- viaversion 5.4.2
+	- voicechat 1.21.8-2.6.4
+	   |-- fabric-key-binding-api-v1 1.0.65+946bf4c3f3
+	   |-- fabric-rendering-v1 12.4.0+e8d43c76f3
+	   \-- voicechat_api 2.6.0
+[13:23:14] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/dj/Downloads/TesteServer/libraries/net/fabricmc/sponge-mixin/0.16.3+mixin.0.8.7/sponge-mixin-0.16.3+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[13:23:14] [main/INFO]: Compatibility level set to JAVA_17
+[13:23:14] [main/INFO]: Compatibility level set to JAVA_21
+[13:23:15] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[13:23:19] [main/INFO]: [Dynamic Lights] Loaded Dynamic Lights by Tschipcraft successfully!
+[13:23:20] [main/INFO]: Carregando extensões...
+[13:23:20] [main/INFO]: 0 extensão(ões) carregada
+[13:23:20] [main/INFO]: Initializing Silk
+[13:23:20] [main/INFO]: Veinminer Version: 2.5.0 (fabric)
+[13:23:21] [Via-Mappingloader-0/INFO]: Loading block connection mappings ...
+[13:23:21] [Via-Mappingloader-0/INFO]: Using FastUtil Long2ObjectOpenHashMap for block connections
+[13:23:21] [DefaultDispatcher-worker-2/INFO]: [STDOUT]: [VeinminerUpdater] veinminer is up to date
+[13:23:21] [main/INFO]: ViaVersion detected server version: 1.21.7-1.21.8 (772)
+[13:23:21] [main/WARN]: ViaVersion does not have any compatible versions for this server version!
+[13:23:21] [main/WARN]: ViaVersion only supports newer client versions. Use ViaBackwards to allow older versions (ViaRewind for 1.7/1.8) to join.
+[13:23:21] [main/WARN]: Get setup help at https://viaversion.com/setup or download ViaBackwards/ViaRewind directly at https://ci.viaversion.com/
+[13:23:21] [main/WARN]: Need more help? Join our Discord at https://viaversion.com/discord
+[13:23:21] [ViaFabric-2/INFO]: Finished mapping loading, shutting down loader executor.
+[13:23:21] [main/INFO]: [voicechat] Compatibility version 20
+[13:23:21] [main/INFO]: [voicechat] Loading plugins
+[13:23:21] [main/INFO]: [voicechat] Loaded 0 plugin(s)
+[13:23:21] [main/INFO]: [voicechat] Initializing plugins
+[13:23:21] [main/INFO]: [voicechat] Initialized 0 plugin(s)
+[13:23:21] [main/INFO]: [voicechat] Successfully registered ViaVersion mappings
+[13:23:21] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[13:23:22] [main/INFO]: Loaded 1407 recipes
+[13:23:22] [main/INFO]: Loaded 1522 advancements
+[13:23:22] [main/INFO]: Applied 0 biome modifications to 0 of 65 new biomes in 909.1 μs
+[13:23:22] [Server thread/INFO]: Initialized mcCoroutineScope (MinecraftServer as executor)
+[13:23:22] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[13:23:22] [Server thread/INFO]: Loading properties
+[13:23:22] [Server thread/INFO]: Default game type: SURVIVAL
+[13:23:22] [Server thread/INFO]: Generating keypair
+[13:23:22] [Server thread/INFO]: Starting Minecraft server on *:2314
+[13:23:22] [e4mc_minecraft-init/INFO]: req: https://broker.e4mc.link/getBestRelay GET
+[13:23:22] [Server thread/INFO]: Using epoll channel type
+[13:23:22] [Server thread/INFO]: Using epoll channel type
+[13:23:22] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:23:22] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[13:23:22] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[13:23:22] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:23:22] [Server thread/INFO]: Preparing level "Dev-Junior"
+[13:23:23] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[13:23:23] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[13:23:23] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[13:23:24] [Server thread/INFO]: Time elapsed: 810 ms
+[13:23:24] [Server thread/INFO]: Done (1.095s)! For help, type "help"
+[13:23:24] [Server thread/ERROR]: Couldn't load server icon
+java.lang.IllegalStateException: Must be 64 pixels wide
+	at knot/com.google.common.base.Preconditions.checkState(Preconditions.java:513) ~[guava-33.3.1-jre.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_49387(MinecraftServer.java:893) ~[server-intermediary.jar:?]
+	at java.base/java.util.Optional.flatMap(Optional.java:289) ~[?:?]
+	at knot/net.minecraft.server.MinecraftServer.method_49384(MinecraftServer.java:890) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:675) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:291) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[13:23:24] [Server thread/INFO]: Demorou 17ms para inicializar o Floodgate
+[13:23:24] [e4mc_minecraft-init/INFO]: resp: (GET https://broker.e4mc.link/getBestRelay) 200
+[13:23:24] [e4mc_minecraft-init/INFO]: using relay na
+[13:23:24] [nioEventLoopGroup-2-1/INFO]: control channel open: [id: 0xd1d0c88e, QuicStreamAddress{streamId=0}]
+[13:23:24] [nioEventLoopGroup-2-1/INFO]: control channel write complete
+[13:23:24] [Server thread/INFO]: ******************************************
+[13:23:24] [Server thread/INFO]: 
+[13:23:24] [Server thread/INFO]: Carregando Geyser versão 2.8.3-b939 (git-master-1600ccb)
+[13:23:24] [Server thread/INFO]: 
+[13:23:24] [Server thread/INFO]: ******************************************
+[13:23:24] [nioEventLoopGroup-2-1/WARN]: e4mc running on Dedicated Server; This works, but isn't recommended as e4mc is designed for short-lived LAN servers
+[13:23:24] [nioEventLoopGroup-2-1/INFO]: Domain assigned: value-sugar.na.e4mc.link
+[13:23:26] [GeyserServer-4-1/INFO]: Geyser iniciado na porta UDP 19132
+[13:23:26] [Server thread/INFO]: Concluído (2,064 s)! Execute /geyser help para obter ajuda!
+[13:23:26] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[13:23:26] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
+[13:23:26] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2766ms or 55 ticks behind
+[13:23:30] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[13:23:30] [Server thread/INFO]: oi<--[HERE]
+[13:24:26] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[13:25:20] [Server thread/INFO]: DJbug_[/127.0.0.1:58146] logged in with entity id 13 at (54.5, 80.0, -232.5)
+[13:25:20] [Server thread/INFO]: [voicechat] Using Fabric Permissions API
+[13:25:20] [Server thread/INFO]: DJbug_ joined the game
+[13:25:21] [Server thread/INFO]: [voicechat] Received secret request of DJbug_ (20)
+[13:25:21] [Server thread/INFO]: [voicechat] Sent secret to DJbug_
+[13:25:21] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 7b313f2d-4ef1-320a-89a4-1db1b1c06e95
+[13:25:22] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 7b313f2d-4ef1-320a-89a4-1db1b1c06e95
+[13:25:22] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player DJbug_ (7b313f2d-4ef1-320a-89a4-1db1b1c06e95) successfully connected to voice chat
+[13:31:20] [nioEventLoopGroup-2-1/INFO]: channel active: [id: 0x01f264bc, QuicStreamAddress{streamId=1}]
+[13:31:21] [nioEventLoopGroup-2-1/INFO]: channel inactive(from MC): [id: 0x01f264bc, QuicStreamAddress{streamId=1}] (MC: [id: 0x23e8173b, L:local:E:1b316d02 ! R:local:e4mc-relay])
+[13:31:21] [nioEventLoopGroup-2-1/INFO]: channel inactive(from Quiclime): [id: 0x01f264bc, QuicStreamAddress{streamId=1}] (MC: [id: 0x23e8173b, L:local:E:1b316d02 ! R:local:e4mc-relay])
+[13:31:22] [nioEventLoopGroup-2-1/INFO]: channel active: [id: 0x1dc15992, QuicStreamAddress{streamId=5}]
+[13:31:25] [Server thread/INFO]: Idris[local:E:e2aac20b] logged in with entity id 1505 at (-18.365781517724592, 63.0, -10.699999988079071)
+[13:31:25] [Server thread/INFO]: Idris joined the game
+[13:31:44] [Server thread/INFO]: [Not Secure] <Idris> oi
+[13:32:14] [Server thread/INFO]: DJbug_ lost connection: Disconnected
+[13:32:14] [Server thread/INFO]: DJbug_ left the game
+[13:32:14] [Server thread/INFO]: [voicechat] Disconnecting client DJbug_
+[13:35:07] [Server thread/INFO]: Idris fell from a high place
+[13:35:33] [Server thread/INFO]: DJbug_[/127.0.0.1:56232] logged in with entity id 2980 at (16.58075017941271, 84.0, -181.4504841321702)
+[13:35:33] [Server thread/INFO]: DJbug_ joined the game
+[13:35:33] [Server thread/INFO]: [voicechat] Received secret request of DJbug_ (20)
+[13:35:33] [Server thread/INFO]: [voicechat] Sent secret to DJbug_
+[13:35:33] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully authenticated player 7b313f2d-4ef1-320a-89a4-1db1b1c06e95
+[13:35:34] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Successfully validated connection of player 7b313f2d-4ef1-320a-89a4-1db1b1c06e95
+[13:35:34] [VoiceChatPacketProcessingThread/INFO]: [voicechat] Player DJbug_ (7b313f2d-4ef1-320a-89a4-1db1b1c06e95) successfully connected to voice chat
+[13:35:43] [Server thread/INFO]: [Not Secure] <Idris> to na villa
+[13:36:24] [Server thread/INFO]: [Not Secure] <DJbug_> coloca o comando /skin Zenitisu
+[13:37:01] [Server thread/INFO]: Idris has made the advancement [Isn't It Iron Pick]
+[13:37:15] [Server thread/INFO]: [Idris: No skin changes]
+[13:37:39] [Server thread/INFO]: [Not Secure] <DJbug_> ou só /skin Teste
+[13:38:02] [Server thread/ERROR]: Failed to set skin 'ely.by:Idris'
+java.util.concurrent.CompletionException: no profile with name idris
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:649) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at knot/net.minecraft.class_3738.run(class_3738.java:18) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18859(class_1255.java:164) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_4093.method_18859(class_4093.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:883) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:179) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_16075(class_1255.java:138) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:865) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:859) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18857(class_1255.java:147) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:823) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:830) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:713) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:291) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: net.lionarius.skinrestorer.exception.TransparentException: no profile with name idris
+	at knot/net.lionarius.skinrestorer.SkinRestorer.lambda$setSkinAsync$2(SkinRestorer.java:158) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646) ~[?:?]
+	... 15 more
+Caused by: java.lang.IllegalArgumentException: no profile with name idris
+	at knot/net.lionarius.skinrestorer.skin.provider.ElyBySkinProvider.getElyByProfile(ElyBySkinProvider.java:107) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.ElyBySkinProvider.loadSkin(ElyBySkinProvider.java:88) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.ElyBySkinProvider$1.load(ElyBySkinProvider.java:56) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.ElyBySkinProvider$1.load(ElyBySkinProvider.java:53) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3574) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2316) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2189) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2079) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache.get(LocalCache.java:4017) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:4040) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:4989) ~[guava-33.3.1-jre.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.ElyBySkinProvider.fetchSkin(ElyBySkinProvider.java:79) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.SkinRestorer.lambda$setSkinAsync$0(SkinRestorer.java:150) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at java.base/java.util.Optional.map(Optional.java:260) ~[?:?]
+	at knot/net.lionarius.skinrestorer.SkinRestorer.lambda$setSkinAsync$1(SkinRestorer.java:150) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+[13:38:32] [Server thread/INFO]: Idris has made the advancement [A Seedy Place]
+[13:39:00] [Server thread/INFO]: [Not Secure] <DJbug_> AKAKAK
+[13:39:15] [Server thread/INFO]: [Not Secure] <Idris> vou fazer uma portal
+[13:39:20] [Server thread/INFO]: [Not Secure] <DJbug_> colocauo comando?
+[13:39:20] [Server thread/INFO]: [Not Secure] <Idris> tem balde?
+[13:39:26] [Server thread/INFO]: [Not Secure] <Idris> nãod e
+[13:39:29] [Server thread/INFO]: Idris has made the advancement [Acquire Hardware]
+[13:39:32] [Server thread/INFO]: [Not Secure] <Idris> não deu certo
+[13:40:13] [Server thread/ERROR]: Failed to set skin 'web:Teste'
+java.util.concurrent.CompletionException: URI is not absolute
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:649) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at knot/net.minecraft.class_3738.run(class_3738.java:18) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18859(class_1255.java:164) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_4093.method_18859(class_4093.java:23) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_24306(MinecraftServer.java:883) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18859(MinecraftServer.java:179) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_16075(class_1255.java:138) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_20415(MinecraftServer.java:865) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16075(MinecraftServer.java:859) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.class_1255.method_18857(class_1255.java:147) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_18857(MinecraftServer.java:823) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_16208(MinecraftServer.java:830) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:713) ~[server-intermediary.jar:?]
+	at knot/net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:291) ~[server-intermediary.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+Caused by: net.lionarius.skinrestorer.exception.TransparentException: URI is not absolute
+	at knot/net.lionarius.skinrestorer.SkinRestorer.lambda$setSkinAsync$2(SkinRestorer.java:158) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:646) ~[?:?]
+	... 15 more
+Caused by: java.lang.IllegalArgumentException: URI is not absolute
+	at java.base/java.net.URL.of(URL.java:862) ~[?:?]
+	at java.base/java.net.URI.toURL(URI.java:1172) ~[?:?]
+	at knot/org.mineskin.request.GenerateRequest.url(GenerateRequest.java:43) ~[org_mineskin_java-client-3.0.6-SNAPSHOT-4588bf35bfd205c1.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.MineskinSkinProvider.loadSkin(MineskinSkinProvider.java:103) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.MineskinSkinProvider$1.load(MineskinSkinProvider.java:69) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.MineskinSkinProvider$1.load(MineskinSkinProvider.java:66) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3574) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2316) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2189) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2079) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache.get(LocalCache.java:4017) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:4040) ~[guava-33.3.1-jre.jar:?]
+	at knot/com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:4989) ~[guava-33.3.1-jre.jar:?]
+	at knot/net.lionarius.skinrestorer.skin.provider.MineskinSkinProvider.fetchSkin(MineskinSkinProvider.java:89) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at knot/net.lionarius.skinrestorer.SkinRestorer.lambda$setSkinAsync$0(SkinRestorer.java:150) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at java.base/java.util.Optional.map(Optional.java:260) ~[?:?]
+	at knot/net.lionarius.skinrestorer.SkinRestorer.lambda$setSkinAsync$1(SkinRestorer.java:150) ~[skinrestorer-2.4.3+1.21.6-fabric.jar:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1760) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808) ~[?:?]
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+[13:41:03] [Server thread/INFO]: [Not Secure] <Idris> falta lava né kk
+[13:41:11] [Server thread/INFO]: [Not Secure] <DJbug_> eu sei onde tem kk
+[13:41:19] [Server thread/INFO]: [Not Secure] <Idris> bora dormir primeiro
+[13:41:44] [Server thread/INFO]: Idris has made the advancement [Sweet Dreams]
+[13:42:27] [Server thread/INFO]: [Not Secure] <DJbug_> coloca /skin set mojang Teste
+[13:42:51] [Server thread/INFO]: [Not Secure] <Idris> onde é
+[13:42:56] [Server thread/INFO]: [Not Secure] <DJbug_> coloca /skin set mojang Teste
+[13:43:14] [Server thread/INFO]: [Not Secure] <DJbug_> vai adicionar a skin?
+[13:43:25] [Server thread/INFO]: [Idris: Skin changed]
+[13:43:40] [Server thread/INFO]: [Not Secure] <DJbug_> Skin do Steve kk
+[13:43:59] [Server thread/INFO]: [Idris: Skin changed]
+[13:44:10] [Server thread/INFO]: [Not Secure] <DJbug_> agr kk
+[13:44:22] [Server thread/INFO]: [Not Secure] <Idris> o nome do dono da skin é zenitsu
+[13:44:28] [Server thread/INFO]: [Not Secure] <DJbug_> F5
+[13:44:36] [Server thread/INFO]: [Not Secure] <Idris> eu já vi
+[13:45:22] [Server thread/INFO]: [Not Secure] <DJbug_> Errei o pakour kk
+[13:46:56] [Server thread/INFO]: [Not Secure] <DJbug_> pa cá
+[13:48:02] [Server thread/INFO]: [Not Secure] <DJbug_> oh man
+[13:48:43] [Server thread/INFO]: [Not Secure] <DJbug_> nah kk
+[13:49:04] [Server thread/INFO]: [Not Secure] <DJbug_> Senhoras e senhores
+[13:49:22] [Server thread/INFO]: Idris has made the advancement [Stone Age]
+[13:49:29] [Server thread/INFO]: Idris has made the advancement [Hot Stuff]
+[13:49:50] [Server thread/INFO]: [Not Secure] <DJbug_> pedra
+[13:50:13] [Server thread/INFO]: [Not Secure] <Idris> ta com lag
+[13:50:22] [Server thread/INFO]: [Not Secure] <Idris> ta com lag
+[13:50:22] [Server thread/INFO]: [Not Secure] <DJbug_> Lag
+[13:50:25] [Server thread/INFO]: [Not Secure] <DJbug_> lag
+[13:50:26] [nioEventLoopGroup-2-1/INFO]: channel inactive(from MC): [id: 0x1dc15992, QuicStreamAddress{streamId=5}] (MC: [id: 0x2be96662, L:local:E:e2aac20b ! R:local:e4mc-relay])
+[13:50:26] [nioEventLoopGroup-2-1/INFO]: channel inactive(from Quiclime): [id: 0x1dc15992, QuicStreamAddress{streamId=5}] (MC: [id: 0x2be96662, L:local:E:e2aac20b ! R:local:e4mc-relay])
+[13:50:26] [Server thread/INFO]: Idris lost connection: Timed out
+[13:50:26] [Server thread/INFO]: Idris left the game
+[13:50:26] [Server thread/INFO]: [voicechat] Disconnecting client Idris
+[13:50:27] [Server thread/INFO]: [Not Secure] <DJbug_> lag
+[13:50:34] [nioEventLoopGroup-2-1/INFO]: channel active: [id: 0x4e90d972, QuicStreamAddress{streamId=9}]
+[13:50:37] [Server thread/INFO]: Idris[local:E:2ac00f48] logged in with entity id 8340 at (213.1306347609379, 76.0, -97.39907315342964)
+[13:50:37] [Server thread/INFO]: Idris joined the game
+[13:50:51] [Server thread/INFO]: [Not Secure] <Idris> lag dms
+[13:50:55] [Server thread/INFO]: [Not Secure] <DJbug_> lag
+[13:51:18] [Server thread/INFO]: [Not Secure] <DJbug_> lava dps água man
+[13:51:49] [Server thread/INFO]: [Not Secure] <DJbug_> lava primeiro
+[13:52:09] [Server thread/INFO]: [Not Secure] <DJbug_> vc pensou kk
+[13:52:10] [Server thread/INFO]: [Not Secure] <Idris> descobri o truque
+[13:53:14] [Server thread/INFO]: [Not Secure] <DJbug_> vou atrás de cascalho pra fazer o esqueiro man
+[13:55:40] [Server thread/INFO]: [Not Secure] <DJbug_> lag
+[13:56:42] [Server thread/INFO]: [Not Secure] <DJbug_> aeee
+[13:56:59] [Server thread/INFO]: DJbug_ has made the advancement [We Need to Go Deeper]
+[13:57:00] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2822ms or 56 ticks behind
+[13:57:00] [Server thread/INFO]: Idris has made the advancement [We Need to Go Deeper]
+[13:57:13] [Server thread/INFO]: [Not Secure] <Idris> tamo quase zerando kk
+[13:57:17] [Server thread/INFO]: [Not Secure] <DJbug_> lugar paia kk
+[13:57:23] [Server thread/INFO]: [Not Secure] <DJbug_> é kk
+[13:58:25] [Server thread/INFO]: [Not Secure] <DJbug_> kk
+[13:58:31] [Server thread/INFO]: [Not Secure] <Idris> que susto
+[13:58:36] [Server thread/INFO]: [Not Secure] <Idris> baixou insta mine?
+[13:58:39] [Server thread/INFO]: [Not Secure] <DJbug_> mod de mineração kk
+[13:59:01] [Server thread/INFO]: [Not Secure] <Idris> se esconde
+[13:59:10] [Server thread/INFO]: [Not Secure] <Idris> vou fazer amadura de ouro
+[13:59:11] [Server thread/INFO]: [Not Secure] <DJbug_> me caguei
+[14:00:49] [Server thread/INFO]: [Not Secure] <DJbug_> bota de ouro pa nóis
+[14:01:30] [Server thread/INFO]: [Not Secure] <Idris> falta duas barras
+[14:01:47] [Server thread/INFO]: [Not Secure] <DJbug_> pra fazer duas botas?
+[14:01:56] [Server thread/INFO]: [Not Secure] <Idris> sim
+[14:02:04] [Server thread/INFO]: [Not Secure] <DJbug_> vou buscar pra tu
+[14:02:23] [nioEventLoopGroup-2-1/INFO]: channel inactive(from MC): [id: 0x4e90d972, QuicStreamAddress{streamId=9}] (MC: [id: 0x22f780b0, L:local:E:2ac00f48 ! R:local:e4mc-relay])
+[14:02:23] [Server thread/INFO]: Idris lost connection: Timed out
+[14:02:23] [Server thread/INFO]: Idris left the game
+[14:02:23] [Server thread/INFO]: [voicechat] Disconnecting client Idris
+[14:02:58] [nioEventLoopGroup-2-1/INFO]: channel inactive(from Quiclime): [id: 0x4e90d972, QuicStreamAddress{streamId=9}] (MC: [id: 0x22f780b0, L:local:E:2ac00f48 ! R:local:e4mc-relay])
+[14:03:05] [nioEventLoopGroup-2-1/INFO]: channel active: [id: 0x70694cc5, QuicStreamAddress{streamId=13}]
+[14:03:08] [Server thread/INFO]: Idris[local:E:ebb96e8c] logged in with entity id 10941 at (62.30000001192093, 80.0, -1.686251135716206)
+[14:03:08] [Server thread/INFO]: Idris joined the game
+[14:04:15] [Server thread/INFO]: [Not Secure] <DJbug_> oh man
+[14:04:23] [nioEventLoopGroup-2-1/INFO]: channel inactive(from MC): [id: 0x70694cc5, QuicStreamAddress{streamId=13}] (MC: [id: 0xa57ca88b, L:local:E:ebb96e8c ! R:local:e4mc-relay])
+[14:04:23] [Server thread/INFO]: Idris lost connection: Timed out
+[14:04:23] [Server thread/INFO]: Idris left the game
+[14:04:23] [Server thread/INFO]: [voicechat] Disconnecting client Idris
+[14:09:12] [Server thread/INFO]: Stopping the server
+[14:09:12] [Server thread/INFO]: ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[14:09:12] [Server thread/INFO]: Desligando o Geyser.
+[14:09:12] [Server thread/INFO]: Geyser encerrado com sucesso.
+[14:09:12] [WebSocketConnectReadThread-128/INFO]: The skin uploader has been closed
+[14:09:14] [Server thread/INFO]: Stopping server
+[14:09:14] [Server thread/INFO]: Saving players
+[14:09:14] [nioEventLoopGroup-2-1/INFO]: channel inactive(from Quiclime): [id: 0x70694cc5, QuicStreamAddress{streamId=13}] (MC: [id: 0xa57ca88b, L:local:E:ebb96e8c ! R:local:e4mc-relay])
+[14:09:14] [Server thread/INFO]: DJbug_ lost connection: Server closed
+[14:09:14] [Server thread/INFO]: DJbug_ left the game
+[14:09:14] [Server thread/INFO]: Saving worlds
+[14:09:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Dev-Junior]'/minecraft:overworld
+[14:09:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Dev-Junior]'/minecraft:the_end
+[14:09:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Dev-Junior]'/minecraft:the_nether
+[14:09:15] [Server thread/INFO]: ThreadedAnvilChunkStorage (Dev-Junior): All chunks are saved
+[14:09:15] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:09:15] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:09:15] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:09:17] [Server Shutdown Thread/INFO]: ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
